@@ -67,7 +67,7 @@ Portfolio: https://dilshangulati.pages.dev
     <td width="44%" valign="middle">
       <h3>Stay Thailand</h3>
       <p>A hotel finder that matches the room to the trip: river, garden, city or sea view, pool, rooftop, high floors, budget and a short walk to BTS or MRT. It links to live prices and writes a room-request note for the hotel in English and Thai.</p>
-      <p><b>86</b> hand-picked hotels · <b>3,141</b> more on the map · <b>17</b> room wishes</p>
+      <p><b>86</b> hand-picked hotels · <b>12</b> provinces · <b>17</b> room wishes</p>
       <p><code>JavaScript</code> <code>Leaflet</code> <code>Wikidata</code> <code>Cloudflare Pages</code></p>
       <p><a href="https://stay-thailand.pages.dev">Live demo</a> · <a href="https://github.com/dilshangulati07/stay-thailand">Code</a></p>
     </td>
