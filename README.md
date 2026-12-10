@@ -5,7 +5,7 @@
 
 Hi, I'm Dilshan. I'm a final-year IT student in Bangkok. I like projects where the details have to be right: real PC parts that must fit together, real train fares and timetables, real cafés with real opening hours. When my apps can't check something, they say so instead of guessing.
 
-**Try them live:** [Thai Trips](https://thai-trips.pages.dev) · [Metro Buddy](https://metro-buddy.pages.dev) · [Kafé Thailand](https://kafe-thailand.pages.dev) · [Rigsmith](https://rigsmith.pages.dev)
+**Try them live:** [Thai Trips](https://thai-trips.pages.dev) · [Stay Thailand](https://stay-thailand.pages.dev) · [Metro Buddy](https://metro-buddy.pages.dev) · [Kafé Thailand](https://kafe-thailand.pages.dev) · [Rigsmith](https://rigsmith.pages.dev)
 
 Portfolio: https://dilshangulati.pages.dev
 
@@ -61,9 +61,18 @@ Portfolio: https://dilshangulati.pages.dev
     </td>
   </tr>
   <tr>
-    <td width="56%" valign="middle" align="center">
-      <img src="assets/velos-phone.png" alt="Velos phone app home screen with PC status, quick actions and routines" width="220">
+    <td width="56%" valign="middle">
+      <a href="https://stay-thailand.pages.dev"><img src="assets/stay-thailand.jpg" alt="Stay Thailand results for a river view and a pool: hotels as key tags with a match percentage, views, floors and the nearest BTS station" width="100%"></a>
     </td>
+    <td width="44%" valign="middle">
+      <h3>Stay Thailand</h3>
+      <p>A hotel finder that matches the room to the trip: river, garden, city or sea view, pool, rooftop, high floors, budget and a short walk to BTS or MRT. It links to live prices and writes a room-request note for the hotel in English and Thai.</p>
+      <p><b>86</b> hand-picked hotels · <b>3,141</b> more on the map · <b>17</b> room wishes</p>
+      <p><code>JavaScript</code> <code>Leaflet</code> <code>Wikidata</code> <code>Cloudflare Pages</code></p>
+      <p><a href="https://stay-thailand.pages.dev">Live demo</a> · <a href="https://github.com/dilshangulati07/stay-thailand">Code</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="44%" valign="middle">
       <h3>Velos</h3>
       <p>A voice assistant that runs completely on my own PC, with a local AI model on the graphics card. My phone and laptop connect to it, so I can control the PC and run coding sessions from anywhere.</p>
@@ -71,12 +80,15 @@ Portfolio: https://dilshangulati.pages.dev
       <p><code>Python</code> <code>FastAPI</code> <code>Ollama</code> <code>faster-whisper</code> <code>Piper</code></p>
       <p><sub>Private repository</sub></p>
     </td>
+    <td width="56%" valign="middle" align="center">
+      <img src="assets/velos-phone.png" alt="Velos phone app home screen with PC status, quick actions and routines" width="220">
+    </td>
   </tr>
 </table>
 
 My web apps share one backend I wrote: a Cloudflare D1 database and a private admin dashboard where I edit the data, approve community posts, see analytics and publish changes back to GitHub in one click.
 
-Thai Trips, Metro Buddy and Kafé Thailand link to each other: a trip through Bangkok suggests the BTS and MRT route, and the destination suggests cafés nearby.
+Thai Trips, Metro Buddy, Kafé Thailand and Stay Thailand link to each other: a trip through Bangkok suggests the BTS and MRT route, the destination suggests cafés and hotels nearby, and every hotel links to cafés around it and the train route there.
 
 I also work on **Whispers of the River**, a first-person horror game in Godot 4, as part of a team.
 
