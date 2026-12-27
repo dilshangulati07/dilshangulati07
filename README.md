@@ -17,6 +17,7 @@ Portfolio: https://dilshangulati.pages.dev
   <tr>
     <td colspan="2" valign="middle">
       <h3>The Last Frequency</h3>
+      <p><a href="https://dilshangulati.pages.dev/#tlf"><img src="assets/the-last-frequency.jpg" alt="The Last Frequency: the Dead Forest at night, a radio tower against the moon and a lit cabin at the end of the road" width="100%"></a></p>
       <p><b>1st Runner-up, AI Game Making, AI &amp; Robotics Hackathon and Competitions 2026 (Bangkok Bank × MIT Media Lab).</b> A first-person horror adventure for the browser on the theme "Save the World", built by a team of two at Cloud 11, Bangkok, 15–18 Dec 2026. In 2049, Elias follows his daughter Mara's voice on an old radio to the signal she has been holding back for three years. Radio frequency puzzles, two weapons, blind enemies that hunt by sound, hiding and breath-holding, QTEs, a three-phase boss and voiced cutscenes; two endings, about 15 minutes.</p>
       <p>No game engine, by competition rule. After we made the top 3, we reworked the game overnight from mentor feedback and pitched the final build the next day. I built the facility, tunnel and reactor, the enemies, combat, the boss and the menus, and overnight the stealth, QTEs, radio powers, cutscene player and first-person hands.</p>
       <p><code>JavaScript</code> <code>three.js</code> <code>Rapier</code> <code>Vite</code> <code>Claude Code</code> <code>Tripo</code> <code>ElevenLabs</code></p>
