@@ -5,6 +5,8 @@
 
 Hi, I'm Dilshan. I'm a final-year IT student in Bangkok. I like projects where the details have to be right: real PC parts that must fit together, real train fares and timetables, real cafés with real opening hours. When my apps can't check something, they say so instead of guessing.
 
+🏆 **1st Runner-up, AI Game Making, AI & Robotics Hackathon and Competitions 2026 (Bangkok Bank × MIT Media Lab)** with [The Last Frequency](https://scheppers.itch.io/the-last-frequency), a browser horror game I built with my teammate Sudasun as team Scheppers.
+
 **Try them live:** [Thai Trips](https://thai-trips.pages.dev) · [Stay Thailand](https://stay-thailand.pages.dev) · [Metro Buddy](https://metro-buddy.pages.dev) · [Kafé Thailand](https://kafe-thailand.pages.dev) · [Rigsmith](https://rigsmith.pages.dev)
 
 Portfolio: https://dilshangulati.pages.dev
@@ -12,6 +14,15 @@ Portfolio: https://dilshangulati.pages.dev
 ## Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="middle">
+      <h3>The Last Frequency</h3>
+      <p><b>1st Runner-up, AI Game Making, AI &amp; Robotics Hackathon and Competitions 2026 (Bangkok Bank × MIT Media Lab).</b> A first-person horror adventure for the browser on the theme "Save the World", built by a team of two at Cloud 11, Bangkok, 15–18 Dec 2026. In 2049, Elias follows his daughter Mara's voice on an old radio to the signal she has been holding back for three years. Radio frequency puzzles, two weapons, blind enemies that hunt by sound, hiding and breath-holding, QTEs, a three-phase boss and voiced cutscenes; two endings, about 15 minutes.</p>
+      <p>No game engine, by competition rule. After we made the top 3, we reworked the game overnight from mentor feedback and pitched the final build the next day. I built the facility, tunnel and reactor, the enemies, combat, the boss and the menus, and overnight the stealth, QTEs, radio powers, cutscene player and first-person hands.</p>
+      <p><code>JavaScript</code> <code>three.js</code> <code>Rapier</code> <code>Vite</code> <code>Claude Code</code> <code>Tripo</code> <code>ElevenLabs</code></p>
+      <p><a href="https://scheppers.itch.io/the-last-frequency">Play</a> · <a href="https://github.com/scheppersstudio/the-last-frequency">Code</a> · <a href="https://www.media.mit.edu/events/game-making/">Event page</a></p>
+    </td>
+  </tr>
   <tr>
     <td width="56%" valign="middle">
       <a href="https://thai-trips.pages.dev"><img src="assets/thai-trips.jpg" alt="Thai Trips, Bangkok to Chiang Mai: fastest, cheapest and most comfortable options and train tickets with running days and fares" width="100%"></a>
@@ -104,6 +115,6 @@ I also work on **Whispers of the River**, a first-person horror game in Godot 4,
 | Area | Tools |
 |---|---|
 | **Web** | HTML · CSS · JavaScript (ES modules) · SVG · Leaflet · Cloudflare Pages and Functions · D1 (SQL) |
-| **3D and games** | three.js · Godot 4 · GDScript |
+| **3D and games** | three.js · Rapier · Vite · Godot 4 · GDScript |
 | **Python and AI** | Python · FastAPI · pytest · Ollama · faster-whisper · Piper |
 | **Tools** | Git · GitHub · Node.js · Tailscale |
