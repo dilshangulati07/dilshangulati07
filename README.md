@@ -74,12 +74,12 @@ Portfolio: https://dilshangulati.pages.dev
   </tr>
   <tr>
     <td width="56%" valign="middle">
-      <a href="https://stay-thailand.pages.dev"><img src="assets/stay-thailand.jpg" alt="Stay Thailand results for a river view and a pool: hotels as key tags with a match percentage, views, floors and the nearest BTS station" width="100%"></a>
+      <a href="https://stay-thailand.pages.dev"><img src="assets/stay-thailand.jpg" alt="Stay Thailand results for a couple who want a river view and a pool in Bangkok: hotel cards with photos, a match seal, stars, price band and the nearest BTS station" width="100%"></a>
     </td>
     <td width="44%" valign="middle">
       <h3>Stay Thailand</h3>
-      <p>A hotel finder that matches the room to the trip: river, garden, city or sea view, pool, rooftop, high floors, budget and a short walk to BTS or MRT. It links to live prices and writes a room-request note for the hotel in English and Thai.</p>
-      <p><b>86</b> hand-picked hotels · <b>12</b> provinces · <b>17</b> room wishes</p>
+      <p>A hotel finder that matches the room to the trip: river, garden, city or sea view, pool, rooftop, high floors, budget and a short walk to BTS or MRT. It links to each hotel's live prices on Agoda and writes a room-request note for the hotel in English and Thai.</p>
+      <p><b>74</b> hand-picked hotels · <b>11</b> provinces · <b>17</b> room wishes</p>
       <p><code>JavaScript</code> <code>Leaflet</code> <code>Wikidata</code> <code>Cloudflare Pages</code></p>
       <p><a href="https://stay-thailand.pages.dev">Live demo</a> · <a href="https://github.com/dilshangulati07/stay-thailand">Code</a></p>
     </td>
